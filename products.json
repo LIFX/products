@@ -78,7 +78,7 @@
       },
       {
         "pid": 10,
-        "name": "LIFX White 800 (LV)",
+        "name": "LIFX White 800",
         "features": {
           "hev": false,
           "color": false,
@@ -98,7 +98,7 @@
       },
       {
         "pid": 11,
-        "name": "LIFX White 800 (HV)",
+        "name": "LIFX White 800",
         "features": {
           "hev": false,
           "color": false,
@@ -680,7 +680,7 @@
       },
       {
         "pid": 39,
-        "name": "LIFX DL WW 700lm",
+        "name": "LIFX Downlight White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -711,7 +711,7 @@
       },
       {
         "pid": 40,
-        "name": "LIFX DL Colour 700lm",
+        "name": "LIFX Downlight Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -866,7 +866,7 @@
       },
       {
         "pid": 49,
-        "name": "LIFX Mini C",
+        "name": "LIFX Color",
         "features": {
           "hev": false,
           "color": true,
@@ -897,7 +897,7 @@
       },
       {
         "pid": 50,
-        "name": "LIFX Mini DD",
+        "name": "LIFX White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -938,7 +938,7 @@
       },
       {
         "pid": 51,
-        "name": "LIFX Mini W",
+        "name": "LIFX White",
         "features": {
           "hev": false,
           "color": false,
@@ -1080,7 +1080,7 @@
       },
       {
         "pid": 57,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Color",
         "features": {
           "hev": false,
           "color": true,
@@ -1111,7 +1111,7 @@
       },
       {
         "pid": 59,
-        "name": "LIFX Mini C",
+        "name": "LIFX Color",
         "features": {
           "hev": false,
           "color": true,
@@ -1142,7 +1142,7 @@
       },
       {
         "pid": 60,
-        "name": "LIFX Mini DD",
+        "name": "LIFX White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -1183,7 +1183,7 @@
       },
       {
         "pid": 61,
-        "name": "LIFX Mini W",
+        "name": "LIFX White",
         "features": {
           "hev": false,
           "color": false,
@@ -1203,7 +1203,7 @@
       },
       {
         "pid": 62,
-        "name": "LIFX (A19) LCM3",
+        "name": "LIFX (A19)",
         "features": {
           "hev": false,
           "color": true,
@@ -1234,7 +1234,7 @@
       },
       {
         "pid": 63,
-        "name": "LIFX (BR30) LCM3",
+        "name": "LIFX (BR30)",
         "features": {
           "hev": false,
           "color": true,
@@ -1265,7 +1265,7 @@
       },
       {
         "pid": 64,
-        "name": "LIFX+ (A19) LCM3",
+        "name": "LIFX+ (A19)",
         "features": {
           "hev": false,
           "color": true,
@@ -1296,7 +1296,7 @@
       },
       {
         "pid": 65,
-        "name": "LIFX+ (BR30) LCM3",
+        "name": "LIFX+ (BR30)",
         "features": {
           "hev": false,
           "color": true,
@@ -1327,7 +1327,7 @@
       },
       {
         "pid": 66,
-        "name": "LIFX Mini W",
+        "name": "LIFX White",
         "features": {
           "hev": false,
           "color": false,
@@ -1347,7 +1347,7 @@
       },
       {
         "pid": 67,
-        "name": "LIFX Candle WW",
+        "name": "LIFX Candle White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -1367,7 +1367,7 @@
       },
       {
         "pid": 68,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Color",
         "features": {
           "hev": false,
           "color": true,
@@ -1450,7 +1450,7 @@
       },
       {
         "pid": 81,
-        "name": "LIFX Candle WW",
+        "name": "LIFX Candle White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -1757,7 +1757,7 @@
       },
       {
         "pid": 96,
-        "name": "LIFX Candle WW",
+        "name": "LIFX Candle White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -1930,7 +1930,7 @@
       },
       {
         "pid": 109,
-        "name": "LIFX NV A19 1100lm",
+        "name": "LIFX Nightvision A19",
         "features": {
           "hev": false,
           "color": true,
@@ -1961,7 +1961,7 @@
       },
       {
         "pid": 110,
-        "name": "LIFX NV BR30 1100lm",
+        "name": "LIFX Nightvision BR30",
         "features": {
           "hev": false,
           "color": true,
@@ -1992,7 +1992,7 @@
       },
       {
         "pid": 111,
-        "name": "LIFX NV A19 1200lm",
+        "name": "LIFX Nightvision A19",
         "features": {
           "hev": false,
           "color": true,
@@ -2023,7 +2023,7 @@
       },
       {
         "pid": 112,
-        "name": "LIFX NV BR30 1100lm",
+        "name": "LIFX Nightvision BR30",
         "features": {
           "hev": false,
           "color": true,
@@ -2054,7 +2054,7 @@
       },
       {
         "pid": 113,
-        "name": "LIFX WW 800lm",
+        "name": "LIFX White to Warm 800lm",
         "features": {
           "hev": false,
           "color": false,
@@ -2095,7 +2095,7 @@
       },
       {
         "pid": 114,
-        "name": "LIFX WW 1000lm",
+        "name": "LIFX White to Warm 1000lm",
         "features": {
           "hev": false,
           "color": false,
@@ -2152,7 +2152,7 @@
       },
       {
         "pid": 116,
-        "name": "LIFX Switch US",
+        "name": "LIFX Switch",
         "features": {
           "hev": false,
           "color": false,
@@ -2292,7 +2292,7 @@
       },
       {
         "pid": 121,
-        "name": "LIFX DL",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -2312,7 +2312,7 @@
       },
       {
         "pid": 122,
-        "name": "LIFX DL",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -2332,7 +2332,7 @@
       },
       {
         "pid": 123,
-        "name": "LIFX Mini 3.1 Color US",
+        "name": "LIFX Mini Color",
         "features": {
           "hev": false,
           "color": true,
@@ -2352,7 +2352,7 @@
       },
       {
         "pid": 124,
-        "name": "LIFX Mini 3.1 Color Intl",
+        "name": "LIFX Mini Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -2372,7 +2372,7 @@
       },
       {
         "pid": 125,
-        "name": "LIFX Mini 3.1 WW US",
+        "name": "LIFX Mini White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -2392,7 +2392,7 @@
       },
       {
         "pid": 126,
-        "name": "LIFX Mini 3.1 WW Intl",
+        "name": "LIFX Mini White to Warm",
         "features": {
           "hev": false,
           "color": false,
@@ -2412,7 +2412,7 @@
       },
       {
         "pid": 127,
-        "name": "LIFX Mini 3.1 W US",
+        "name": "LIFX Mini White",
         "features": {
           "hev": false,
           "color": false,
@@ -2432,7 +2432,7 @@
       },
       {
         "pid": 128,
-        "name": "LIFX Mini 3.1 W Intl",
+        "name": "LIFX Mini White",
         "features": {
           "hev": false,
           "color": false,
@@ -2572,7 +2572,7 @@
       },
       {
         "pid": 135,
-        "name": "LIFX GU10 Color US",
+        "name": "LIFX GU10 Color",
         "features": {
           "hev": false,
           "color": true,
@@ -2592,7 +2592,7 @@
       },
       {
         "pid": 136,
-        "name": "LIFX GU10 Color Intl",
+        "name": "LIFX GU10 Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -2612,7 +2612,7 @@
       },
       {
         "pid": 137,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Color",
         "features": {
           "hev": false,
           "color": true,
@@ -2632,7 +2632,7 @@
       },
       {
         "pid": 138,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -2816,7 +2816,7 @@
       },
       {
         "pid": 153,
-        "name": "LIFX PAR38 US",
+        "name": "LIFX PAR38",
         "features": {
           "hev": false,
           "color": true,
@@ -2836,7 +2836,7 @@
       },
       {
         "pid": 154,
-        "name": "LIFX PAR38 Intl",
+        "name": "LIFX PAR38",
         "features": {
           "hev": false,
           "color": true,
@@ -2876,7 +2876,7 @@
       },
       {
         "pid": 156,
-        "name": "LIFX A21 1000lm Intl",
+        "name": "LIFX A21",
         "features": {
           "hev": false,
           "color": true,
@@ -3020,7 +3020,7 @@
       },
       {
         "pid": 165,
-        "name": "LIFX A19 Intl",
+        "name": "LIFX A19",
         "features": {
           "hev": false,
           "color": true,
@@ -3051,7 +3051,7 @@
       },
       {
         "pid": 166,
-        "name": "LIFX BR30 Intl",
+        "name": "LIFX BR30",
         "features": {
           "hev": false,
           "color": true,
@@ -3082,7 +3082,7 @@
       },
       {
         "pid": 167,
-        "name": "LIFX DL AU",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -3113,7 +3113,7 @@
       },
       {
         "pid": 168,
-        "name": "LIFX DL US",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -3420,7 +3420,7 @@
       },
       {
         "pid": 178,
-        "name": "LIFX Downlight US",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -3451,7 +3451,7 @@
       },
       {
         "pid": 179,
-        "name": "LIFX Downlight US",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -3482,7 +3482,7 @@
       },
       {
         "pid": 180,
-        "name": "LIFX Downlight US",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -3544,7 +3544,7 @@
       },
       {
         "pid": 182,
-        "name": "LIFX Color A19 Intl",
+        "name": "LIFX Color A19",
         "features": {
           "hev": false,
           "color": true,
@@ -3575,7 +3575,7 @@
       },
       {
         "pid": 185,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Color",
         "features": {
           "hev": false,
           "color": true,
@@ -3606,7 +3606,7 @@
       },
       {
         "pid": 186,
-        "name": "LIFX Candle C Intl",
+        "name": "LIFX Candle Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -3668,7 +3668,7 @@
       },
       {
         "pid": 188,
-        "name": "LIFX Candle Intl",
+        "name": "LIFX Candle",
         "features": {
           "hev": false,
           "color": true,
@@ -3719,7 +3719,7 @@
       },
       {
         "pid": 192,
-        "name": "LIFX Everyday A19 Intl",
+        "name": "LIFX Everyday A19",
         "features": {
           "hev": false,
           "color": true,
@@ -3774,7 +3774,7 @@
       },
       {
         "pid": 202,
-        "name": "LIFX Ceiling 13x26 Intl",
+        "name": "LIFX Ceiling 33x66cm",
         "features": {
           "hev": false,
           "color": true,
@@ -3953,7 +3953,7 @@
       },
       {
         "pid": 208,
-        "name": "LIFX Everyday Lightstrip Intl",
+        "name": "LIFX Everyday Lightstrip",
         "features": {
           "hev": false,
           "color": true,
@@ -3973,7 +3973,7 @@
       },
       {
         "pid": 211,
-        "name": "LIFX Everyday Permanent Outdoor US",
+        "name": "LIFX Everyday Permanent Outdoor",
         "features": {
           "hev": false,
           "color": true,
@@ -4024,7 +4024,7 @@
       },
       {
         "pid": 214,
-        "name": "LIFX Permanent Outdoor Intl",
+        "name": "LIFX Permanent Outdoor",
         "features": {
           "hev": false,
           "color": true,
@@ -4055,7 +4055,7 @@
       },
       {
         "pid": 215,
-        "name": "LIFX Candle C",
+        "name": "LIFX Candle Color",
         "features": {
           "hev": false,
           "color": true,
@@ -4086,7 +4086,7 @@
       },
       {
         "pid": 216,
-        "name": "LIFX Candle C Intl",
+        "name": "LIFX Candle Colour",
         "features": {
           "hev": false,
           "color": true,
@@ -4148,7 +4148,7 @@
       },
       {
         "pid": 218,
-        "name": "LIFX Tube Intl",
+        "name": "LIFX Tube",
         "features": {
           "hev": false,
           "color": true,
@@ -4210,7 +4210,7 @@
       },
       {
         "pid": 220,
-        "name": "LIFX Luna Intl",
+        "name": "LIFX Luna",
         "features": {
           "hev": false,
           "color": true,
@@ -4241,7 +4241,7 @@
       },
       {
         "pid": 221,
-        "name": "LIFX Spot Intl",
+        "name": "LIFX Spot",
         "features": {
           "hev": false,
           "color": true,
@@ -4272,7 +4272,7 @@
       },
       {
         "pid": 222,
-        "name": "LIFX Path Intl",
+        "name": "LIFX Path",
         "features": {
           "hev": false,
           "color": true,
@@ -4303,7 +4303,7 @@
       },
       {
         "pid": 223,
-        "name": "LIFX DL",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -4334,7 +4334,7 @@
       },
       {
         "pid": 224,
-        "name": "LIFX DL Intl",
+        "name": "LIFX Downlight",
         "features": {
           "hev": false,
           "color": true,
@@ -4365,7 +4365,7 @@
       },
       {
         "pid": 225,
-        "name": "LIFX PAR38 Intl",
+        "name": "LIFX PAR38",
         "features": {
           "hev": false,
           "color": true,
@@ -4412,7 +4412,7 @@
       },
       {
         "pid": 229,
-        "name": "LIFX Path Intl",
+        "name": "LIFX Path",
         "features": {
           "hev": false,
           "color": true,
@@ -4432,7 +4432,7 @@
       },
       {
         "pid": 259,
-        "name": "LIFX Round Path SuperColor US",
+        "name": "LIFX Path SuperColor (Round)",
         "features": {
           "hev": false,
           "color": true,
@@ -4463,7 +4463,7 @@
       },
       {
         "pid": 260,
-        "name": "LIFX Round Path SuperColor Intl",
+        "name": "LIFX Path SuperColor (Round)",
         "features": {
           "hev": false,
           "color": true,
@@ -4494,7 +4494,7 @@
       },
       {
         "pid": 261,
-        "name": "LIFX Spot SuperColor US",
+        "name": "LIFX Spot SuperColor",
         "features": {
           "hev": false,
           "color": true,
@@ -4525,7 +4525,7 @@
       },
       {
         "pid": 262,
-        "name": "LIFX Spot SuperColor Intl",
+        "name": "LIFX Spot SuperColor",
         "features": {
           "hev": false,
           "color": true,
@@ -4556,7 +4556,7 @@
       },
       {
         "pid": 263,
-        "name": "LIFX Floor Lamp Spot US",
+        "name": "LIFX Ultra Trio Floor Lamp",
         "features": {
           "hev": false,
           "color": true,
@@ -4587,7 +4587,7 @@
       },
       {
         "pid": 264,
-        "name": "LIFX Floor Lamp Spot Intl",
+        "name": "LIFX Ultra Trio Floor Lamp",
         "features": {
           "hev": false,
           "color": true,
@@ -4653,7 +4653,7 @@
       },
       {
         "pid": 266,
-        "name": "LIFX Ceiling 13\" Intl",
+        "name": "LIFX Ceiling 33cm",
         "features": {
           "hev": false,
           "color": true,
@@ -4719,7 +4719,7 @@
       },
       {
         "pid": 268,
-        "name": "LIFX Mirror Intl",
+        "name": "LIFX Mirror",
         "features": {
           "hev": false,
           "color": true,
@@ -4781,7 +4781,7 @@
       },
       {
         "pid": 270,
-        "name": "LIFX Color Intl",
+        "name": "LIFX Color",
         "features": {
           "hev": false,
           "color": true,
@@ -4843,7 +4843,7 @@
       },
       {
         "pid": 272,
-        "name": "LIFX Color Intl",
+        "name": "LIFX Color",
         "features": {
           "hev": false,
           "color": true,
@@ -4905,7 +4905,7 @@
       },
       {
         "pid": 274,
-        "name": "LIFX Color Intl",
+        "name": "LIFX Color",
         "features": {
           "hev": false,
           "color": true,
@@ -4967,7 +4967,7 @@
       },
       {
         "pid": 276,
-        "name": "LIFX Luna Intl",
+        "name": "LIFX Luna",
         "features": {
           "hev": false,
           "color": true,
@@ -5060,7 +5060,7 @@
       },
       {
         "pid": 281,
-        "name": "LIFX SuperColor A21 Intl",
+        "name": "LIFX SuperColor A21",
         "features": {
           "hev": false,
           "color": true,
@@ -5122,7 +5122,7 @@
       },
       {
         "pid": 283,
-        "name": "LIFX SuperColor PAR38 Intl",
+        "name": "LIFX SuperColor PAR38",
         "features": {
           "hev": false,
           "color": true,
@@ -5153,7 +5153,7 @@
       },
       {
         "pid": 300,
-        "name": "LIFX Everyday Permanent Outdoor US",
+        "name": "LIFX Everyday Permanent Outdoor",
         "features": {
           "hev": false,
           "color": true,
@@ -5173,7 +5173,7 @@
       },
       {
         "pid": 317,
-        "name": "LIFX Color",
+        "name": "LIFX Ultra Color 800lm",
         "features": {
           "hev": false,
           "color": true,
@@ -5193,7 +5193,7 @@
       },
       {
         "pid": 318,
-        "name": "LIFX Color Intl",
+        "name": "LIFX Ultra Colour 800lm",
         "features": {
           "hev": false,
           "color": true,
